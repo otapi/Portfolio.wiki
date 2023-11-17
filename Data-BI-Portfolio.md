@@ -8,7 +8,7 @@ Please see below some examples of my work. If you are interested more about me, 
 * Medium: https://otapi.medium.com/
 * GitHub: https://github.com/otapi
 
-_All the confidential data was masked and/or was obfuscated with random numbers, random text on the pictures to ensure to protect data of my previous employers._
+_All the confidential data was masked and/or was obfuscated with random numbers, random text on the pictures to ensure to keep confidential company data private._
 
 ***
 ## PowerBI Dashboard: Weekly status with workload and price analysis
