@@ -42,6 +42,7 @@ The company's standard Date table from the DWH is loaded and extended with weekl
 ![image](https://github.com/otapi/Portfolio/assets/31888571/1eec1093-fc9e-4de2-8378-864857222c09)
 
 I'm using Calculation Groups in Tabular Editor for Time Intelligence measures to reduce the number of measures.
+[link](#_Barnabas-Nagy-//-Turning-Boring-Data-into-Insights_)
 ***
 
 BI Automation: AS-TS
