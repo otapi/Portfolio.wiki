@@ -1,6 +1,7 @@
 # _Barnabas Nagy // Turning Boring Data into Insights_
 
 I'm an experienced Senior Project Manager and Data Analyst/BI Developer with a demonstrated history of working in the translation and localization industry on multi-linguistic projects who analyze and report finance data of the projects. Google Cloud Certified Professional Data Engineer, building up automated data flows and dashboards to continuously evaluate wordcounts and other workload/financials data for the whole program team. Skilled in Localization Project Management, C# and Python development and BI dashboards. Strong program and project management professional with a University / Master of Science focused in Information Engineering at University of Miskolc.
+
 Please see below some examples of my work. If you are interested more about me, also see my social contacts:
 * email: otapi@protonmail.ch
 * LinkedIn: [Barnabas Nagy | LinkedIn](https://www.linkedin.com/in/otapi/)
