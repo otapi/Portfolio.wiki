@@ -45,42 +45,43 @@ I'm using Calculation Groups in Tabular Editor for Time Intelligence measures to
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
+## BI Automation: AS-TS
+### Overview
+### Some features
 
-BI Automation: AS-TS
-Overview
-Some features
-
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
-
 ## Migration an Excel (with heavy VBA) Finance and Production tracking of a small company to Azure cloud
 
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
-
 ## SSRS and Excel Power Query Report: SymTracking xls
 
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
+## Project Overview SharePoint Site With embedded Excels
+### Project status xls with BTs and embedded SP page
+### Schedule page
+### QA Dashboard with automated refersh from QA Excel sheets
 
-Project Overview SharePoint site
-Project status xls with BTs and embedded SP page
-Schedule page
-QA Dashboard with automated referesh from QA Excel sheets
-
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
+## Power Automate Flows
+### Client POs
+### Export completed task from MS ToDo to Excel sheet
 
-Power Automate Flows
-Oracle POs
-Export completed task from MS ToDo to Excel sheet
-
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
+## PowerBI Dashboard: Project finances
 
-PowerBI Dashboard: KnowBe4
-
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
+## POC project with for Google Cloud
 
-POC project with Google Cloud
-
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
+## Python ETL with distributed workload between 14 VM machines
+### Client's SSRS report ETL to local SQL
+### PowerBI Dashboard
 
-Python ETL with distributed workload between 14 VM machines
-MS Fabric data process
-PowerBI Dashboard
+[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
