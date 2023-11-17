@@ -19,7 +19,7 @@ _All the confidential data was masked and/or was obfuscated with random numbers,
 ### UI Features
 ![image](https://github.com/otapi/Portfolio/assets/31888571/849c199d-f849-4bdf-9e16-7e0fd7039875)
 
-1. Slicer for Client
+1. Slicer to select Account/Client
 2. Responsive buttons to the other pages
 3. Slicers for languages and services
 4. PI and KPI cards on each pages with sparklines to show the history of the PI. KPI cards show different border colors with three (bad, warning and good) sentiments.
