@@ -26,7 +26,7 @@ _All the confidential data was masked and/or was obfuscated with random numbers,
 5. Arrow button to expand for more slicers for the page
 6. Last synch with the data of ERP system. Instead of showing the last refresh time, it shows the actual time spent since last updated data available.
 7. Date period slicer for the actual page
-8. The table below list a tabular view wide table with actual selected/filtered items on the page. Starting with actual links to the jobs and tasks to open them in the ERP system directly. The user can either click on the links or open the table in Focus mode.
+8. The table below is a wide table with actual selected/filtered items on the page. Starting with actual links to the jobs and tasks to open them in the ERP system directly. The user can either click on the links or open the table in Focus mode with all the columns.
 
 ### Data Model
 ![image](https://github.com/otapi/Portfolio/assets/31888571/f25241c1-d5de-4f35-b175-10ab98fc4e67)
