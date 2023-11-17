@@ -14,7 +14,7 @@ _All the confidential data was masked and/or was obfuscated with random numbers,
 ## PowerBI Dashboard: Weekly status with workload and price analysis
 ![image](https://github.com/otapi/Portfolio/assets/31888571/8147fa4e-9a39-4fcb-bd7f-9b2c0d89c6e0)
 
-
+![image](https://github.com/otapi/Portfolio/assets/31888571/0e35fcbf-5a94-4af9-809b-5ea2ccb8af9d)
 
 ### UI Features
 ![image](https://github.com/otapi/Portfolio/assets/31888571/849c199d-f849-4bdf-9e16-7e0fd7039875)
@@ -28,13 +28,20 @@ _All the confidential data was masked and/or was obfuscated with random numbers,
 7. Date period slicer for the actual page
 8. The table below list a tabular view wide table with actual selected/filtered items on the page. Starting with actual links to the jobs and tasks to open them in the ERP system directly. The user can either click on the links or open the table in Focus mode.
 
-## PowerBI Dashboard: SymTracking
+### Data Model
+![image](https://github.com/otapi/Portfolio/assets/31888571/f25241c1-d5de-4f35-b175-10ab98fc4e67)
 
-### Visuals
+The data of the ERP system is replicated to an SQL DWH server with a snowflake scheme of database with multiple fact tables and lot of dimension tables. To optimize performance of PowerBI, the required data is loaded to a star scheme with one fact table (tasks). Any other related (and required) fact tables (e.g. orderAmounts and salesAmounts) are loaded into dimension tables by aggregating and pivoting the data and grouping by the taskId to make 1:1 relationships. 
+The DAX measures are organized into the top table into folders.
 
+![image](https://github.com/otapi/Portfolio/assets/31888571/9e6c6c1d-3a00-4fce-813a-e64c3de5b811)
 
-Data model
+Most of the Power Queries uses SQL queries with inner joins and aggregations to create the star scheme. To reduce the refresh time and data load, each sources are filtered in the SQL query for specified Fiscal years and Client Ids in parameters.
+The company's standard Date table from the DWH is loaded and extended with weekly and Monthly period dates.
 
+![image](https://github.com/otapi/Portfolio/assets/31888571/1eec1093-fc9e-4de2-8378-864857222c09)
+
+I'm using Calculation Groups in Tabular Editor for Time Intelligence measures to reduce the number of measures.
 ***
 
 BI Automation: AS-TS
@@ -43,11 +50,11 @@ Some features
 
 ***
 
-Migration an Excel (with heavy VBA) Finance and Production tracking of a small company to Azure cloud
+## Migration an Excel (with heavy VBA) Finance and Production tracking of a small company to Azure cloud
 
 ***
 
-SSRS and Excel Power Query Report: SymTracking xls
+## SSRS and Excel Power Query Report: SymTracking xls
 
 ***
 
