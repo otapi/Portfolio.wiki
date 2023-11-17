@@ -46,8 +46,27 @@ I'm using Calculation Groups in Tabular Editor for Time Intelligence measures to
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
 ## BI Automation: AS-TS
-### Overview
+![image](https://github.com/otapi/Portfolio/assets/31888571/c19ca299-3efe-48ca-91e8-e9022aec8861)
+
+A server side python based application running 24/7 on a virtual machine. Actions triggered by schedule or events from the message broker [RabbitMQ](https://www.rabbitmq.com/) implementation of the company (aka ServiceLayer). The AS-TS server is listening to the channel of the ERP system which sends events based on user actions. Actions are performed on conditions of events, like automate processes of the ERP system or synching a Trello dashboard with user comments - both via OData connections to the ERP and the Trello API.
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/411561c1-a20d-4e6a-b5d7-41048203b8b5)
+
+Action triggers class is to define specific triggers with actions for each supported account/client. Triggers are based on schedule or specified events from the RabbitMQ.
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/188bfbf6-cd7c-4ecc-a180-f15f33661151)
+Action class is to define the high level logic. Methods handling APIs (ERP, Trello, local Office365), file and SQL activities are in separated class. 
+ 
 ### Some features
+* Automated quote creation: 
+> The quote creation is triggered and status is showned by a special task in the ERP. AS-TS opens the account specific template with a local Excel instance and fills the values based on data from the ERP. It exports to PDF and upload to the ERP.
+* AutoPrep - Prepare workflows and tasks
+> Automatize loc handoff preparation, creating of tasks in the ERP, and preparing file structure for archiving
+* Warn due task
+> Send a warning message to assignee when a task is due in 30 minutes 
+* Fill sales order info from MS Dynamic Navision
+> Adds and fills a custom field to the ERP task with the sales order number if it exists in the Navision for the actual task
+* Synch ERP task user comments with Trello dashboard 
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
