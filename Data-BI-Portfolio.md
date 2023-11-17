@@ -12,8 +12,11 @@ _All the confidential data was masked and/or was obfuscated with random numbers,
 
 ***
 
-PowerBI Dashboard: SymTracking
-Visuals
+## PowerBI Dashboard: SymTracking
+
+### Visuals
+
+
 Data model
 
 ***
