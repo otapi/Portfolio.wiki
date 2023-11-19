@@ -165,7 +165,7 @@ As I track part of my tasks with the Microsoft ToDo (see above), I need to expor
 This is an project finance overview dashboard published to the company's on-prem Power BI Server for project managers. The data of the ERP system is replicated to an SQL DWH server with a snowflake scheme of database with multiple fact tables and lot of dimension tables. The data is loaded into the Power BI via SQL queries. 
 
 ### Monthly Quotes Amounts
-Quoted amounts per Months
+Dashboard to visualize the Quoted amounts per Months
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/67501912-2efb-42fc-bb6a-815f67a7b0d0)
 
