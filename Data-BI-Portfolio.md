@@ -149,11 +149,11 @@ The main flow calls the subflow 'onePO' at each purchase order number.
 ![image](https://github.com/otapi/Portfolio/assets/31888571/355e687c-74d7-44b8-9f31-e07bcc90f1cd)
 
 ### Assign Due date to a flagged Outlook email
-I am tracking part of my ad-hoc todos and delegated tasks via the received emails themselves by adding due date to them and viewing in Microsoft Todo app. However, the mobile app of MS Outlook doesn't have a feature to add due date to mails easily. As workaround, I wrote this cloud flow to automatically add a due date for any flagged emails.
+I am tracking part of my ad-hoc todos and delegated tasks via the received emails themselves by adding due date to them and viewing in Microsoft Todo app. However, the mobile app of Microsoft Outlook doesn't have a feature to add due date to mails easily. As workaround, I wrote this cloud flow to automatically add a due date for any flagged emails.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/5d4bdafd-d638-45e5-b2e3-0d7bb12abe9b)
 
-### Export completed task from MS ToDo
+### Export completed task from Microsoft ToDo
 As I track part of my tasks in the Microsoft ToDo (as above), I need to export the completed task to Excel to analyze and archive it. Without native feature to export from MS ToDo, I created this cloud flow to export by completed ToDo tasks to Excel sheet.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/2863df76-7cd6-403e-b174-2cea05c0423d)
