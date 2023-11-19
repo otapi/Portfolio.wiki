@@ -153,14 +153,32 @@ I am tracking part of my ad-hoc todos and delegated tasks via the received email
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/5d4bdafd-d638-45e5-b2e3-0d7bb12abe9b)
 
-### Export completed task from Microsoft ToDo
-As I track part of my tasks in the Microsoft ToDo (as above), I need to export the completed task to Excel to analyze and archive it. Without native feature to export from MS ToDo, I created this cloud flow to export by completed ToDo tasks to Excel sheet.
+### Export completed tasks from Microsoft ToDo
+As I track part of my tasks with the Microsoft ToDo (see above), I need to export the completed task to Excel to analyze and archive it. Without native feature to export from MS ToDo, I created this cloud flow to export all completed ToDo tasks to Excel sheet.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/2863df76-7cd6-403e-b174-2cea05c0423d)
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
 ## PowerBI Dashboard: Project finances
+
+This is an project finance overview dashboard published to the company's on-prem Power BI Server for project managers. The data of the ERP system is replicated to an SQL DWH server with a snowflake scheme of database with multiple fact tables and lot of dimension tables. The data is loaded into the Power BI via SQL queries. 
+
+### Monthly Quotes Amounts
+Quoted amounts per Months
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/67501912-2efb-42fc-bb6a-815f67a7b0d0)
+
+### Gross Margin dashboard
+
+Dashboard to analyze gross margins of completed jobs
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/bdbd684d-74c9-4197-bd09-c233d2e2a16a)
+
+### Symfonie Sales Amounts
+Dashboard to compare the quoted amounts and the actually added sales lines to the ERP system
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/b159166f-6e57-4db4-af35-666be5050dd1)
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
