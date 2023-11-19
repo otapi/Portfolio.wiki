@@ -181,13 +181,3 @@ Dashboard to compare the quoted amounts and the actually added sales lines to th
 ![image](https://github.com/otapi/Portfolio/assets/31888571/b159166f-6e57-4db4-af35-666be5050dd1)
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
-***
-## POC project with for Google Cloud
-
-[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
-***
-## Python ETL with distributed workload between 14 VM machines
-### Client's SSRS report ETL to local SQL
-### PowerBI Dashboard
-
-[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
