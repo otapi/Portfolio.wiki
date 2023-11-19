@@ -59,14 +59,21 @@ Action class is to define the high level logic. Methods handling APIs (ERP, Trel
  
 ### Some features
 * Automated quote creation: 
-> The quote creation is triggered and status is showned by a special task in the ERP. AS-TS opens the account specific template with a local Excel instance and fills the values based on data from the ERP. It exports to PDF and upload to the ERP.
+  * The quote creation is triggered and status is showned by a special task in the ERP. AS-TS opens the account specific template with a local Excel instance and fills the values based on data from the ERP. It exports to PDF and upload to the ERP.
+
 * AutoPrep - Prepare workflows and tasks
-> Automatize loc handoff preparation, creating of tasks in the ERP, and preparing file structure for archiving
+  * Automatize loc handoff preparation, creating of tasks in the ERP, and preparing file structure for archiving
+
 * Warn due task
-> Send a warning message to assignee when a task is due in 30 minutes 
+  * Send a warning message to assignee when a task is due in 30 minutes 
+
 * Fill sales order info from MS Dynamic Navision
-> Adds and fills a custom field to the ERP task with the sales order number if it exists in the Navision for the actual task
-* Synch ERP task user comments with Trello dashboard 
+  * Adds and fills a custom field to the ERP task with the sales order number if it exists in the Navision for the actual task
+
+* Synch ERP task user comments to Trello dashboard
+  * add comment threads as new Trello card to ToDo list
+  * update existing Trello task with new comments on existing comment threads
+  * move the Trello card of the comment thread to Done list when the last comment is from an internal user 
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
