@@ -77,18 +77,24 @@ Action class is to define the high level logic. Methods handling APIs (ERP, Trel
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
-## Migration an Excel (with heavy VBA) Finance and Production tracking of a small company to Azure cloud
+## SSRS and Excel Power Query Report: SymTracking
+While we use a web based ERP system to track production, the UI of ERP has some limitations and engineers got to used a wide tabular view in old Excel based tracking xls files with autofilter feature. I have built this solution to mimic the legacy view of tracking xls files with the actual ERP data and adding some extra features which are missing from ERP:
+* gross margin calculation
+* productivity difference from reference values
+  * shows the 100% diff from the reference productivity hours. Below 0% means less hours were paid than the productivity ref, 0% means the same hours were paid, and anything above 0% means more hours were paid than the reference hours.  
 
-[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
-***
-## SSRS and Excel Power Query Report: SymTracking xls
+![image](https://github.com/otapi/Portfolio/assets/31888571/2384dab5-fa00-4cd5-b4a7-21bff82e2b1d)
+The users can open the SSRS report directly on the Power BI Report Server browser, but for this application it is used only for error debug in case the refresh of the SymTracking Excel would failed.
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/80d712ed-bd74-44a8-bd7e-ed188b17e53b)
+The result of the SQL query is a wide table filtering the DWH of ERP for only specific accounts. 
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
 ## Project Overview SharePoint Site With embedded Excels
 ### Project status xls with BTs and embedded SP page
 ### Schedule page
-### QA Dashboard with automated refersh from QA Excel sheets
+### QA Dashboard with automated refresh from QA Excel sheets
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
