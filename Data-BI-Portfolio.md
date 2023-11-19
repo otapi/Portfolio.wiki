@@ -134,7 +134,21 @@ The second table stores all the listed errors in the QA forms. The M scripts ite
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
 ## Power Automate Flows
-### Client POs
+### Retrieve Details of Purchase Orders
+Usually we have 150-200 active purchase orders at the client, and we are allowed to invoice only amounts registered as delivered on the client's finance portal. As part of the Monthly invoicing, the project manager has to open each POs individually and save screenshot for registered delivered amount to be invoiced as evidence.
+I created a desktop flow to automate and speed up this process. The list of purchase orders can be exported from the portal as Excel file, the main flow iterates through the PO numbers from the Excel sheet. 
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/2673fa3a-b452-4562-aa27-260ce0d028b0)
+
+The main flow calls the subflow 'onePO' at each purchase order number.
+* navigates the browser to the details page of the purchase order
+* Checks and updates the log.txt file. Sometimes the flow brakes, the script is error prone to resume the process from the last logged purchase order.
+* Saves the opened purchase order details page to png file
+* Get the details of the purchase order (like delivered, invoiced amounts) and appends to the POs.csv
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/355e687c-74d7-44b8-9f31-e07bcc90f1cd)
+
+
 ### Export completed task from MS ToDo to Excel sheet
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
