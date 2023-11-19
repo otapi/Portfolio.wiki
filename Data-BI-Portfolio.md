@@ -112,10 +112,24 @@ SQL query of the SSRS report is a wide table filtering the DWH of ERP for only s
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
-## Project Overview SharePoint Site With embedded Excels
-### Project status xls with BTs and embedded SP page
-### Schedule page
-### QA Dashboard with automated refresh from QA Excel sheets
+## Power Query: QA Dashboard
+We receive linguistic review results from client via separated Excel files for each languages and projects using the same format. I created a Power Query process to automatize the previously manual load of all Excel QA forms from a local folder. The loaded tables are shared on SharePoint to all stakeholders; like reviewers and translators to able to see the results and search for any issue descriptions for their reference.
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/31961c88-50ef-4130-b08a-b10f6f0e79a3)
+
+### Summary table
+One of the result tables is the LC_Summary, which stores the header info of all QA forms. The M script iterates on all xlsx files below the specified folder.
+![image](https://github.com/otapi/Portfolio/assets/31888571/580af8a1-57d3-4751-a8bb-d0257d616c60)
+
+The QA form contains 4 columns with info, each of them is parsed in separated M functions, e.g. see one of them:
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/589b9d6e-cdc3-4294-a054-11147d52a991)
+ 
+### Records table
+The second table stores all the listed errors in the QA forms. The M scripts iterates on all xlsx files in the QA form folder and parse the error records from them calling the 'Transform File - Records' M function:
+![image](https://github.com/otapi/Portfolio/assets/31888571/9a97cc06-de4d-41b2-ac8d-4789ebe5e39a)
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/0f45bdf4-a298-4e2c-8e0d-d07c0855bd05)
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
