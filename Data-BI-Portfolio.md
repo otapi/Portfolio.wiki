@@ -78,16 +78,37 @@ Action class is to define the high level logic. Methods handling APIs (ERP, Trel
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
 ## SSRS and Excel Power Query Report: SymTracking
-While we use a web based ERP system to track production, the UI of ERP has some limitations and engineers got to used a wide tabular view in old Excel based tracking xls files with autofilter feature. I have built this solution to mimic the legacy view of tracking xls files with the actual ERP data and adding some extra features which are missing from ERP:
-* gross margin calculation
-* productivity difference from reference values
-  * shows the 100% diff from the reference productivity hours. Below 0% means less hours were paid than the productivity ref, 0% means the same hours were paid, and anything above 0% means more hours were paid than the reference hours.  
+While we use a web based ERP system to track production, the UI of ERP has some limitations and engineers got to used a wide tabular view in old Excel based tracking xls files with autofilter feature. I have built this solution to mimic the legacy view of tracking xls files with the actual ERP data and added some extra features which are missing from ERP. 
+Had to consider some limitations when the SSRS report was selected:
+* The company has an on-prem Power BI server which is limited to pre-set time interval updates (e.g. once per an hour). The production engineers have to see live data with the shorter latency - they should able to trigger the data refresh themselves instead of scheduled updates
+* The DWH SQL server of the ERP is limited only for few users. Production engineers have no access to the DWH, they can't refresh data of Power Query/SQL connection with their own users.
+
+The users open the read-only Excel file and click on Refresh in Excel when they want to see up to date data. This ensures the engineers see that possible latest ERP data and reduces the workload of the DWH server to only on-demand updates. 
+![image](https://github.com/otapi/Portfolio/assets/31888571/4116dc20-5b2e-40e8-a980-196e607c10e3)
+
+Added gross margin calculation based on the order and sales finance lines
+ 
+![image](https://github.com/otapi/Portfolio/assets/31888571/5f0eb8a1-7a8f-4bf0-8fe1-1d6d9985ee7a)
+
+Added calendar with heatmap of workload for each resources
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/2af3d488-1796-428d-ad2b-ca9c3b5112c7)
+
+The Power Query of the Excel file loads the data from the SSRS report directly via the contact point of the SSRS server. 
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/3fa5b944-fc02-4b6e-85e7-de16876ac9ee)
+
+The users can change settings in the Excel file to pre-filter the SSRS report on specific statuses or clients. This reduces the workload and load time as the SQL query of SSRS report is pre-filtered using these values as parameters. 
+
+![image](https://github.com/otapi/Portfolio/assets/31888571/58823699-84e5-418c-9e1a-5644919284d9)
+
+The users can open the SSRS report directly on the Power BI Report Server browser, but for this application it is used only for troubleshoot in case the refresh of the SymTracking Excel would have any issues.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/2384dab5-fa00-4cd5-b4a7-21bff82e2b1d)
-The users can open the SSRS report directly on the Power BI Report Server browser, but for this application it is used only for error debug in case the refresh of the SymTracking Excel would failed.
+
+SQL query of the SSRS report is a wide table filtering the DWH of ERP for only specific accounts. 
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/80d712ed-bd74-44a8-bd7e-ed188b17e53b)
-The result of the SQL query is a wide table filtering the DWH of ERP for only specific accounts. 
 
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
