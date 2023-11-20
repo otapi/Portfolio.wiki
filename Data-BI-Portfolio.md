@@ -50,7 +50,7 @@ I'm using Calculation Groups in Tabular Editor for Time Intelligence measures to
 
 A server side python based application running 24/7 on a virtual machine. Actions triggered by schedule or events from the message broker [RabbitMQ](https://www.rabbitmq.com/) implementation of the company (aka ServiceLayer). The AS-TS server is listening to the channel of the ERP system which sends events based on user actions. Actions are performed on conditions of events, like automate processes of the ERP system or synching a Trello dashboard with user comments - both via OData connections to the ERP and the Trello API.
 
-![image](https://github.com/otapi/Portfolio/assets/31888571/201d1409-b9b3-4f02-a519-8047645ce246)
+![image](https://github.com/otapi/Portfolio/assets/31888571/7ee62055-3d04-43e9-b95c-870b6a333d97)
 
 Action triggers class is to define specific triggers with actions for each supported account/client. Triggers are based on schedule or specified events from the RabbitMQ.
 
