@@ -50,16 +50,17 @@ I'm using Calculation Groups in Tabular Editor for Time Intelligence measures to
 
 A server side python based application running 24/7 on a virtual machine. Actions triggered by schedule or events from the message broker [RabbitMQ](https://www.rabbitmq.com/) implementation of the company (aka ServiceLayer). The AS-TS server is listening to the channel of the ERP system which sends events based on user actions. Actions are performed on conditions of events, like automate processes of the ERP system or synching a Trello dashboard with user comments - both via OData connections to the ERP and the Trello API.
 
-![image](https://github.com/otapi/Portfolio/assets/31888571/411561c1-a20d-4e6a-b5d7-41048203b8b5)
+![image](https://github.com/otapi/Portfolio/assets/31888571/201d1409-b9b3-4f02-a519-8047645ce246)
 
 Action triggers class is to define specific triggers with actions for each supported account/client. Triggers are based on schedule or specified events from the RabbitMQ.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/188bfbf6-cd7c-4ecc-a180-f15f33661151)
+
 Action class is to define the high level logic. Methods handling APIs (ERP, Trello, local Office365), file and SQL activities are in separated class. 
  
 ### Some features
-* Automated quote creation: 
-  * The quote creation is triggered and status is showned by a special task in the ERP. AS-TS opens the account specific template with a local Excel instance and fills the values based on data from the ERP. It exports to PDF and upload to the ERP.
+* Automated quote creation
+  * The quote creation is triggered and status is shown by a special task in the ERP. AS-TS opens the account specific template with a local Excel instance and fills the values based on data from the ERP. It exports to PDF and upload to the ERP.
 
 * AutoPrep - Prepare workflows and tasks
   * Automatize loc handoff preparation, creating of tasks in the ERP, and preparing file structure for archiving
@@ -81,9 +82,10 @@ Action class is to define the high level logic. Methods handling APIs (ERP, Trel
 While we use a web based ERP system to track production, the UI of ERP has some limitations and engineers got to used a wide tabular view in old Excel based tracking xls files with autofilter feature. I have built this solution to mimic the legacy view of tracking xls files with the actual ERP data and added some extra features which are missing from ERP. 
 Had to consider some limitations when the SSRS report was selected:
 * The company has an on-prem Power BI server which is limited to pre-set time interval updates (e.g. once per an hour). The production engineers have to see live data with the shorter latency - they should able to trigger the data refresh themselves instead of scheduled updates
-* The DWH SQL server of the ERP is limited only for few users. Production engineers have no access to the DWH, they can't refresh data of Power Query/SQL connection with their own users.
+* The DWH SQL server of the ERP is limited only for few users. Production engineers have no access to the DWH, they can't refresh data of Power Query/SQL connection with their own users
+* Creating restricted views in the DWH SQL server is also limited due internal policy
 
-The users open the read-only Excel file and click on Refresh in Excel when they want to see up to date data. This ensures the engineers see that possible latest ERP data and reduces the workload of the DWH server to only on-demand updates. 
+The users open the read-only Excel file and click on Refresh in Excel when they want to see up to date data. This ensures the engineers see the possible latest ERP data and reduces the workload of the DWH server to only on-demand updates. 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/4116dc20-5b2e-40e8-a980-196e607c10e3)
 
 Added gross margin calculation based on the order and sales finance lines
@@ -113,7 +115,7 @@ SQL query of the SSRS report is a wide table filtering the DWH of ERP for only s
 [back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
 ***
 ## Power Query: QA Dashboard
-We receive linguistic review results from client via separated Excel files for each languages and projects using the same format. I created a Power Query process to automatize the previously manual load of all Excel QA forms from a local folder. The loaded tables are shared on SharePoint to all stakeholders; like reviewers and translators to able to see the results and search for any issue descriptions for their reference.
+We receive linguistic review results from client via separated Excel files for each languages and projects using the same format. I created a Power Query ETL to automatize the previously manual load of all Excel QA forms from a local folder. The loaded tables are shared on SharePoint to all stakeholders; like reviewers and translators to able to see the results and search for any issue descriptions for their reference.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/31961c88-50ef-4130-b08a-b10f6f0e79a3)
 
@@ -138,9 +140,9 @@ The second table stores all the listed errors in the QA forms. The M scripts ite
 Usually we have 150-200 active purchase orders at the client, and we are allowed to invoice only amounts registered as delivered on the client's finance portal. As part of the Monthly invoicing, the project manager has to open each POs individually and save screenshot for registered delivered amount to be invoiced as evidence.
 I created a desktop flow to automate and speed up this process. The list of purchase orders can be exported from the portal as Excel file, the main flow iterates through the PO numbers from the Excel sheet. 
 
-![image](https://github.com/otapi/Portfolio/assets/31888571/2673fa3a-b452-4562-aa27-260ce0d028b0)
+![image](https://github.com/otapi/Portfolio/assets/31888571/f9a5a274-0131-4833-bb15-739534da8ba8)
 
-The main flow calls the subflow 'onePO' at each purchase order number.
+The main flow calls the subflow 'onePO' at each purchase order number:
 * navigates the browser to the details page of the purchase order
 * Checks and updates the log.txt file. Sometimes the flow brakes, the script is error prone to resume the process from the last logged purchase order.
 * Saves the opened purchase order details page to png file
@@ -162,7 +164,7 @@ As I track part of my tasks with the Microsoft ToDo (see above), I need to expor
 ***
 ## PowerBI Dashboard: Project finances
 
-This is an project finance overview dashboard published to the company's on-prem Power BI Server for project managers. The data of the ERP system is replicated to an SQL DWH server with a snowflake scheme of database with multiple fact tables and lot of dimension tables. The data is loaded into the Power BI via SQL queries. 
+This is a project finance overview dashboard published to the company's on-prem Power BI Server for project managers. The data of the ERP system is replicated to an SQL DWH server with a snowflake scheme of database with multiple fact tables and lot of dimension tables. The data is loaded into the Power BI via SQL queries. 
 
 ### Monthly Quotes Amounts
 Dashboard to visualize the Quoted amounts per Months
