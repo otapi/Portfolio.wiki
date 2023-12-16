@@ -29,6 +29,8 @@ _All the confidential data was masked and/or was obfuscated with random numbers 
 8. The table below is a wide table with actual selected/filtered items on the page. Starting with actual links to the jobs and tasks to open them in the ERP system directly. The user can either click on the links or open the table in Focus mode with all the columns.
 
 ### Data Model
+![image](https://github.com/otapi/Portfolio/assets/31888571/10d589d6-95c7-4ed9-b70c-164f8b5f8bc0)
+
 ![image](https://github.com/otapi/Portfolio/assets/31888571/f25241c1-d5de-4f35-b175-10ab98fc4e67)
 
 The data of the ERP system is replicated to an SQL DWH server with a snowflake scheme of database with multiple fact tables and lot of dimension tables. To optimize performance of PowerBI, the required data is loaded to a star scheme with one fact table (tasks). Any other related (and required) fact tables (e.g. orderAmounts and salesAmounts) are loaded into dimension tables by aggregating and pivoting the data and grouping by the taskId to make 1:1 relationships. 
@@ -37,9 +39,11 @@ The DAX measures are organized into the top table into folders.
 ![image](https://github.com/otapi/Portfolio/assets/31888571/9e6c6c1d-3a00-4fce-813a-e64c3de5b811)
 
 Most of the Power Queries uses SQL queries with inner joins and aggregations to create the star scheme. To reduce the refresh time and data load, each sources are filtered in the SQL query for specified Fiscal years and Client Ids in parameters.
+![image](https://github.com/otapi/Portfolio/assets/31888571/45e5fbe5-e296-4793-a49f-908fb6fc021d)
+
 The company's standard Date table from the DWH is loaded and extended with weekly and Monthly period dates.
 
-![image](https://github.com/otapi/Portfolio/assets/31888571/1eec1093-fc9e-4de2-8378-864857222c09)
+![image](https://github.com/otapi/Portfolio/assets/31888571/20606bb0-5032-4020-836e-754ed3769186)
 
 I'm using Calculation Groups in Tabular Editor for Time Intelligence measures to reduce the number of measures.
 
