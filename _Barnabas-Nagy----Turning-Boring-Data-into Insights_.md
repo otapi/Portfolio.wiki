@@ -1,5 +1,3 @@
-# _Barnabas Nagy // Turning Boring Data into Insights_
-
 I'm an experienced Data Engineer and Data Analyst/BI Developer with a demonstrated history of working in Retail and the translation and localization industry on multi-linguistic projects who analyze and report finance data.
 You can see my portfolio site here with some examples of my work.
 
