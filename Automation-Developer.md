@@ -14,7 +14,7 @@ Action triggers class is to define specific triggers with actions for each suppo
 
 Action class is to define the high level logic. Methods handling APIs (ERP, Trello, local Office365), file and SQL activities are in separated class. 
  
-### Some features
+Some features
 * Automated quote creation
   * The quote creation is triggered and status is shown by a special task in the ERP. AS-TS opens the account specific template with a local Excel instance and fills the values based on data from the ERP. It exports to PDF and upload to the ERP.
 
@@ -34,7 +34,7 @@ Action class is to define the high level logic. Methods handling APIs (ERP, Trel
 
 ***
 ## Power Automate Flows
-### Retrieve Details of Purchase Orders
+Retrieve Details of Purchase Orders
 Usually we have 150-200 active purchase orders at the client, and we are allowed to invoice only amounts registered as delivered on the client's finance portal. As part of the Monthly invoicing, the project manager has to open each POs individually and save screenshot for registered delivered amount to be invoiced as evidence.
 I created a desktop flow to automate and speed up this process. The list of purchase orders can be exported from the portal as Excel file, the main flow iterates through the PO numbers from the Excel sheet. 
 
@@ -47,13 +47,13 @@ The main flow calls the subflow 'onePO' at each purchase order number:
 * Get the details of the purchase order (like delivered, invoiced amounts) and appends to the POs.csv
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/355e687c-74d7-44b8-9f31-e07bcc90f1cd)
-
-### Assign Due date to a flagged Outlook email
+***
+Assign Due date to a flagged Outlook email
 I am tracking part of my ad-hoc todos and delegated tasks via the received emails themselves by adding due date to them and viewing in Microsoft Todo app. However, the mobile app of Microsoft Outlook doesn't have a feature to add due date to mails easily. As workaround, I wrote this cloud flow to automatically add a due date for any flagged emails.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/5d4bdafd-d638-45e5-b2e3-0d7bb12abe9b)
-
-### Export completed tasks from Microsoft ToDo
+***
+Export completed tasks from Microsoft ToDo
 As I track part of my tasks with the Microsoft ToDo (see above), I need to export the completed task to Excel to analyze and archive it. Without native feature to export from MS ToDo, I created this cloud flow to export all completed ToDo tasks to Excel sheet.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/2863df76-7cd6-403e-b174-2cea05c0423d)
@@ -62,18 +62,18 @@ As I track part of my tasks with the Microsoft ToDo (see above), I need to expor
 ![image](https://github.com/user-attachments/assets/1358dacb-011b-4277-b981-ac74c40850b1)
 Instruments was a general purpose tool to support production, reporting, financial and any possible automatizable tasks
 Base concept is to be use various data sources (filelists, Excel sheets, web based list etc.) as an unified SQL database and run automation scripts based on the source. The 'scripts' were custom made .net classes for various purposes, like convert language encoding of files, fill quote template xls files with actual figures, running validation and linguistic tests on xml, json, text files. Automate desktop apps like Word, Excel, localization tools via API or command line.
-## A - tags
+* A - tags
 Scripts can be filtered by enable/disable any tags. All scripts are enabled – thus all scripts are listed - at the start up. More tags can be enabled by right click.
-## B – list of scripts
+* B – list of scripts
 List of (filtered) scripts. Select one or more scripts you want to run in one session.
 Run more scripts in one session:
 You can select more scripts by holiding CTRL or SHIFT keys. The script will run in the selected order.
-## C – parameters of selected script
+* C – parameters of selected script
 Special parameters for the selected script. A dropdown text parameter can be edited by right click. All manually added entries will be stored for future use.
-## D – parsers of selected script
+* D – parsers of selected script
 List of parsers (datasources) of a selected scripts.
-•	Excel table: a sheet in an Excel file. If it is red, some error occured during checking of the excel file (e.g. missing specified file).
-•	Filebrowser: folders or files can be droped here by mouse, or by CTRL+V from the clipboard. Enabled ’Branch zip content’ to list all files inside zip. 
+** Excel table: a sheet in an Excel file. If it is red, some error occured during checking of the excel file (e.g. missing specified file).
+** Filebrowser: folders or files can be droped here by mouse, or by CTRL+V from the clipboard. Enabled ’Branch zip content’ to list all files inside zip. 
 
 
 
