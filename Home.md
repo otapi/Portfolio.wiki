@@ -9,8 +9,7 @@ Main areas of my portfolio:
 _All the confidential data was masked and/or was obfuscated with random numbers on the screenshots to ensure keeping confidential company data private._
 
 If you are interested more about me, also see my social contacts:
-* email: otapi@protonmail.ch
-* LinkedIn: [Barnabas Nagy | LinkedIn](https://www.linkedin.com/in/otapi/)
-* Medium: https://otapi.medium.com/
+* email: [barnabas_nagy@outlook.com](mailto:barnabas_nagy@outlook.com)
+* LinkedIn: [Barnabas Nagy | LinkedIn](http://www.linkedin.com/in/-barnabas-nagy)
 * GitHub: https://github.com/otapi
 
