@@ -1,7 +1,7 @@
-## Rewrote REST API Azure Function App #C#
+## Rewrote REST API Azure Function App [C#]
 Legacy data solution ingest had an Azure Function App which acted as HTTP REST API for a data warehouse solution. Had to fix performance issues when some incoming json payload were simply missed. Optimized the logic and code, then Built and deployed to Azure with VS Code. The changes were fixed the ingest problems without major changes in the architecture of datawarehouse.
 ***
-## BI Automation: AS-TS
+## BI Automation: AS-TS [python]
 ![image](https://github.com/otapi/Portfolio/assets/31888571/c19ca299-3efe-48ca-91e8-e9022aec8861)
 
 A server side python based application running 24/7 on a virtual machine. Actions triggered by schedule or events from the message broker [RabbitMQ](https://www.rabbitmq.com/) implementation of the company (aka ServiceLayer). The AS-TS server is listening to the channel of the ERP system which sends events based on user actions. Actions are performed on conditions of events, like automate processes of the ERP system or synching a Trello dashboard with user comments - both via OData connections to the ERP and the Trello API.
@@ -58,7 +58,8 @@ As I track part of my tasks with the Microsoft ToDo (see above), I need to expor
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/2863df76-7cd6-403e-b174-2cea05c0423d)
 ***
-## Instruments - A .net Desktop Automation Tool
+## Instruments - A .net Desktop Automation Tool [C#, SQL]
+<img width="944" height="491" alt="image" src="https://github.com/user-attachments/assets/1358dacb-011b-4277-b981-ac74c40850b1" />
 Instruments was a general purpose tool to support production, reporting, financial and any possible automatizable tasks
 Base concept is to be use various data sources (filelists, Excel sheets, web based list etc.) as an unified SQL database and run automation scripts based on the source. The 'scripts' were custom made .net classes for various purposes, like convert language encoding of files, fill quote template xls files with actual figures, running validation and linguistic tests on xml, json, text files. Automate desktop apps like Word, Excel, localization tools via API or command line.
 ## A - tags
