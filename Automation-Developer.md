@@ -1,4 +1,4 @@
-## Rewrote REST API Azure Function App 
+## Rewrote REST API Azure Function App #C#
 Legacy data solution ingest had an Azure Function App which acted as HTTP REST API for a data warehouse solution. Had to fix performance issues when some incoming json payload were simply missed. Optimized the logic and code, then Built and deployed to Azure with VS Code. The changes were fixed the ingest problems without major changes in the architecture of datawarehouse.
 ***
 ## BI Automation: AS-TS
