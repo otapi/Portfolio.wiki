@@ -1,5 +1,7 @@
+## Rewrote REST API Azure Function App 
+Legacy data solution ingest had an Azure Function App which acted as HTTP REST API for a data warehouse solution. Had to fix performance issues when some incoming json payload were simply missed. Optimized the logic and code, then Built and deployed to Azure with VS Code. The changes were fixed the ingest problems without major changes in the architecture of datawarehouse.
+***
 ## BI Automation: AS-TS
-#python #MessageQueue #REST API #OData
 ![image](https://github.com/otapi/Portfolio/assets/31888571/c19ca299-3efe-48ca-91e8-e9022aec8861)
 
 A server side python based application running 24/7 on a virtual machine. Actions triggered by schedule or events from the message broker [RabbitMQ](https://www.rabbitmq.com/) implementation of the company (aka ServiceLayer). The AS-TS server is listening to the channel of the ERP system which sends events based on user actions. Actions are performed on conditions of events, like automate processes of the ERP system or synching a Trello dashboard with user comments - both via OData connections to the ERP and the Trello API.
