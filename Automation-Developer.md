@@ -59,7 +59,7 @@ As I track part of my tasks with the Microsoft ToDo (see above), I need to expor
 ![image](https://github.com/otapi/Portfolio/assets/31888571/2863df76-7cd6-403e-b174-2cea05c0423d)
 ***
 ## Instruments - A .net Desktop Automation Tool [C#, SQL]
-<img width="944" height="491" alt="image" src="https://github.com/user-attachments/assets/1358dacb-011b-4277-b981-ac74c40850b1" />
+![image](https://github.com/user-attachments/assets/1358dacb-011b-4277-b981-ac74c40850b1)
 Instruments was a general purpose tool to support production, reporting, financial and any possible automatizable tasks
 Base concept is to be use various data sources (filelists, Excel sheets, web based list etc.) as an unified SQL database and run automation scripts based on the source. The 'scripts' were custom made .net classes for various purposes, like convert language encoding of files, fill quote template xls files with actual figures, running validation and linguistic tests on xml, json, text files. Automate desktop apps like Word, Excel, localization tools via API or command line.
 ## A - tags
