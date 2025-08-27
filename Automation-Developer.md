@@ -72,8 +72,8 @@ You can select more scripts by holiding CTRL or SHIFT keys. The script will run 
 Special parameters for the selected script. A dropdown text parameter can be edited by right click. All manually added entries will be stored for future use.
 * D – parsers of selected script
 List of parsers (datasources) of a selected scripts.
-** Excel table: a sheet in an Excel file. If it is red, some error occured during checking of the excel file (e.g. missing specified file).
-** Filebrowser: folders or files can be droped here by mouse, or by CTRL+V from the clipboard. Enabled ’Branch zip content’ to list all files inside zip. 
+* * Excel table: a sheet in an Excel file. If it is red, some error occured during checking of the excel file (e.g. missing specified file).
+* * Filebrowser: folders or files can be droped here by mouse, or by CTRL+V from the clipboard. Enabled ’Branch zip content’ to list all files inside zip. 
 
 
 
