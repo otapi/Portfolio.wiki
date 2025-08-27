@@ -57,5 +57,23 @@ I am tracking part of my ad-hoc todos and delegated tasks via the received email
 As I track part of my tasks with the Microsoft ToDo (see above), I need to export the completed task to Excel to analyze and archive it. Without native feature to export from MS ToDo, I created this cloud flow to export all completed ToDo tasks to Excel sheet.
 
 ![image](https://github.com/otapi/Portfolio/assets/31888571/2863df76-7cd6-403e-b174-2cea05c0423d)
+***
+## Instruments - A .net Desktop Automation Tool
+Instruments was a general purpose tool to support production, reporting, financial and any possible automatizable tasks
+Base concept is to be use various data sources (filelists, Excel sheets, web based list etc.) as an unified SQL database and run automation scripts based on the source. The 'scripts' were custom made .net classes for various purposes, like convert language encoding of files, fill quote template xls files with actual figures, running validation and linguistic tests on xml, json, text files. Automate desktop apps like Word, Excel, localization tools via API or command line.
+## A - tags
+Scripts can be filtered by enable/disable any tags. All scripts are enabled – thus all scripts are listed - at the start up. More tags can be enabled by right click.
+## B – list of scripts
+List of (filtered) scripts. Select one or more scripts you want to run in one session.
+Run more scripts in one session:
+You can select more scripts by holiding CTRL or SHIFT keys. The script will run in the selected order.
+## C – parameters of selected script
+Special parameters for the selected script. A dropdown text parameter can be edited by right click. All manually added entries will be stored for future use.
+## D – parsers of selected script
+List of parsers (datasources) of a selected scripts.
+•	Excel table: a sheet in an Excel file. If it is red, some error occured during checking of the excel file (e.g. missing specified file).
+•	Filebrowser: folders or files can be droped here by mouse, or by CTRL+V from the clipboard. Enabled ’Branch zip content’ to list all files inside zip. 
 
-[back to the top](#barnabas-nagy--turning-boring-data-intoinsights)
+
+
+
